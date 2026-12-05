@@ -1,0 +1,175 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@layer utilities {
+  .font-handwriting {
+    font-family: 'Ma Shan Zheng', 'Caveat', cursive, "PingFang SC", sans-serif;
+  }
+  .font-typewriter {
+    font-family: 'JetBrains Mono', monospace;
+  }
+  .font-serif-title {
+    font-family: 'Noto Serif SC', 'Syne', "PingFang SC", "Hiragino Sans GB", serif;
+    letter-spacing: -0.01em;
+  }
+  .font-card-title {
+    font-family: 'Noto Sans SC', 'Plus Jakarta Sans', "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    letter-spacing: -0.01em;
+  }
+  .font-display-creative {
+    font-family: 'Noto Sans SC', 'Syne', "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    letter-spacing: -0.01em;
+  }
+  .font-display-playful {
+    font-family: 'ZCOOL KuaiLe', cursive, sans-serif;
+  }
+  .font-brand-en {
+    font-family: 'Syne', sans-serif;
+  }
+}
+
+/* Avant-Garde Editorial Aesthetics */
+body {
+  background-color: #FFFDF5;
+  color: #181816;
+  font-family: 'Plus Jakarta Sans', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+  background-image: radial-gradient(rgba(24, 24, 22, 0.075) 1.2px, transparent 1.2px);
+  background-size: 24px 24px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Brutalist / Avant-Garde Shadow Utilities */
+.shadow-brutal-sm {
+  box-shadow: 2px 2px 0px #181816;
+}
+.shadow-brutal {
+  box-shadow: 4px 4px 0px #181816;
+}
+.shadow-brutal-lg {
+  box-shadow: 6px 6px 0px #181816;
+}
+.shadow-brutal-purple {
+  box-shadow: 4px 4px 0px #7C3AED;
+}
+.shadow-brutal-yellow {
+  box-shadow: 4px 4px 0px #FFE600;
+}
+
+/* Handwritten Underline & Circle Effects */
+.handwritten-circle {
+  position: relative;
+}
+.handwritten-circle::after {
+  content: '';
+  position: absolute;
+  inset: -6px -10px;
+  border: 2.5px solid #7C3AED;
+  border-radius: 50% 45% 55% 40% / 40% 60% 40% 60%;
+  pointer-events: none;
+  opacity: 0.95;
+  transform: rotate(-2deg);
+}
+
+.handwritten-underline {
+  position: relative;
+  display: inline-block;
+}
+.handwritten-underline::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 100%;
+  height: 5px;
+  background-color: #FFE600;
+  z-index: -1;
+  transform: rotate(-0.5deg);
+}
+
+/* Avant-Garde Editorial Cards */
+.index-card {
+  background-color: #FFFFFF;
+  border: 2px solid #181816;
+  box-shadow: 4px 4px 0px #181816;
+  transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.22s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.22s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.index-card:hover {
+  border-color: #181816;
+  transform: translate(-2px, -3px);
+  box-shadow: 7px 7px 0px #181816;
+}
+
+/* Avant-Garde Laboratory Stagger Fade Animation */
+@keyframes staggerFadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(18px) scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-stagger-fade {
+  opacity: 0;
+  animation: staggerFadeInUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Stagger delays for grid / list cards */
+.animate-stagger-fade:nth-child(1) { animation-delay: 0.04s; }
+.animate-stagger-fade:nth-child(2) { animation-delay: 0.08s; }
+.animate-stagger-fade:nth-child(3) { animation-delay: 0.12s; }
+.animate-stagger-fade:nth-child(4) { animation-delay: 0.16s; }
+.animate-stagger-fade:nth-child(5) { animation-delay: 0.20s; }
+.animate-stagger-fade:nth-child(6) { animation-delay: 0.24s; }
+.animate-stagger-fade:nth-child(7) { animation-delay: 0.28s; }
+.animate-stagger-fade:nth-child(8) { animation-delay: 0.32s; }
+.animate-stagger-fade:nth-child(9) { animation-delay: 0.36s; }
+.animate-stagger-fade:nth-child(10) { animation-delay: 0.40s; }
+.animate-stagger-fade:nth-child(11) { animation-delay: 0.44s; }
+.animate-stagger-fade:nth-child(12) { animation-delay: 0.48s; }
+.animate-stagger-fade:nth-child(n+13) { animation-delay: 0.52s; }
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F6F1E8;
+}
+::-webkit-scrollbar-thumb {
+  background: #181816;
+  border-radius: 0px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #704CFF;
+}
+
+
+/* Google Translate Overrides */
+body > .skiptranslate {
+  display: none !important;
+}
+.goog-te-banner-frame.skiptranslate {
+  display: none !important;
+}
+body {
+  top: 0px !important;
+}
+
+
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.bg-noise {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+}

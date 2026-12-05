@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix 姑的",
+  "description": "姑的idea official",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
